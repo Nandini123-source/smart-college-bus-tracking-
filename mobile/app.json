@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Smart College Bus",
+    "slug": "smart-college-bus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Smart College Bus to share the driver's current bus location while the app is open."
+        }
+      ]
+    ],
+    "extra": {
+      "apiUrl": "http://10.0.2.2:5000/api"
+    }
+  }
+}
